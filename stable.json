@@ -1,6 +1,7 @@
 {
-    "version":  "4.2.0",
-    "sha256":  "7ebfd994e1c12efbf591c34554998f74d59bdf91023155a4400122b424f424ad",
+    "version":  "4.9.0",
+    "sha256":  "bb2d5632a2c924c7c83238a92f1e6cf87bfcc4094e383a495db26501788262dd",
+    "signature":  "0Z9yzwouceYHeVAq+nRJFZxNutIeXtM9F7oH6oMSdpKnKnKNNyhMuGNdJQlRpJV5JEubV+jt3TlC2sz6Ng3/VOMvWXGkq0UE0alWXKUOPj0HAwbtachDmd48mxAbBs3NT/32TjzYuLgq8s3XdZ6zz+RMwB1eO0U3sWGQSWYJ2vdUVNViDuCB7EDUS4R8+n4SBtXor9hQ2MsGNXHmt2mvzvAgZTIVMncOozb/vp63BiwX7e4GI2sTpSEQliS7OYbfAKXVHN9MNcamRGnEbCtEHEuVngMSoAxffTcPgOP+DOlo5/EIwFPYnSG54uVTsE/GuB+t3C+S1Rs1qUxGsdbu2Q==",
     "downloadUrl":  "https://raw.githubusercontent.com/Kyzxcv/KoYoX-Multi/main/KoYoX_Multi.exe",
-    "notes":  "KoYoX v4.2.0 Stable: ธีม Pure Carbon Black, หน้า Splash อนิเมชั่น, ล็อกอินแยกโปรไฟล์, รองรับ Private Server ครบ 3 แบบ และระบบอัปเดตอัตโนมัติ"
+    "notes":  "KoYoX v4.9.0: ช่องติ๊ก ☑/☐ เลือกไอดีที่จะรันอิสระ + ระบบย่อ/ซ่อนจออัตโนมัติ (Set \u0026 Forget) + เคลียร์ RAM หลังเปิดเกมโดยไม่แย่งโฟกัส + FPS ซิงก์ 2 ทาง (15–240 FPS) ปรับได้ทั้งใน KoYoX และในเกม Roblox"
 }
