@@ -1,7 +1,7 @@
 {
-    "version":  "4.9.0",
-    "sha256":  "bb2d5632a2c924c7c83238a92f1e6cf87bfcc4094e383a495db26501788262dd",
-    "signature":  "0Z9yzwouceYHeVAq+nRJFZxNutIeXtM9F7oH6oMSdpKnKnKNNyhMuGNdJQlRpJV5JEubV+jt3TlC2sz6Ng3/VOMvWXGkq0UE0alWXKUOPj0HAwbtachDmd48mxAbBs3NT/32TjzYuLgq8s3XdZ6zz+RMwB1eO0U3sWGQSWYJ2vdUVNViDuCB7EDUS4R8+n4SBtXor9hQ2MsGNXHmt2mvzvAgZTIVMncOozb/vp63BiwX7e4GI2sTpSEQliS7OYbfAKXVHN9MNcamRGnEbCtEHEuVngMSoAxffTcPgOP+DOlo5/EIwFPYnSG54uVTsE/GuB+t3C+S1Rs1qUxGsdbu2Q==",
+    "version":  "5.0.0",
+    "sha256":  "7bf53540f178d54650f4852add2a213a3c72b63af184e0dcb99216e9ea6c550a",
+    "signature":  "iGO5Dnt5a938MrVoIvoNjBL59FdRGciR+FuZ06SepAx9NDX6mSXW40eqcGArSTrHni0S4Px1HNfVpxFZQ5pEv6il+QaIEw7hd8Ff8rgRpe2qlh8Aa8rXe9qkeYJ60o+ZzSzUMh7advg3fcl3fOhi00lJBjlA14JYC8opiAieFxwCaCAZwGoxi80+GR/TyfxG6wPAKzfkA/QGrIdDN0o3lVQssWCPjNX0C7ByHJx5L692xifoyPMU+ThbRsZwmWjpc6wNjFCz4uwUSWlOOQKqc1F/1/WPB7tvNFdcw4WT3e5sVYKW0Q8KlvpOx/I3LpAk98S20FQ/7UUARW11Ly1yrg==",
     "downloadUrl":  "https://raw.githubusercontent.com/Kyzxcv/KoYoX-Multi/main/KoYoX_Multi.exe",
-    "notes":  "KoYoX v4.9.0: ช่องติ๊ก ☑/☐ เลือกไอดีที่จะรันอิสระ + ระบบย่อ/ซ่อนจออัตโนมัติ (Set \u0026 Forget) + เคลียร์ RAM หลังเปิดเกมโดยไม่แย่งโฟกัส + FPS ซิงก์ 2 ทาง (15–240 FPS) ปรับได้ทั้งใน KoYoX และในเกม Roblox"
+    "notes":  "KoYoX v5.0.0: โครงสร้าง Modular 12 ไฟล์ + ตรวจจับหลุด/โดนเตะจริง (Log+Presence) + โปรไฟล์เกม 1 คลิก + RAM Guard รายจอ + คีย์ลัด Ctrl+Shift+H/G + เช็ค Cookie ทั้งหมด + แจ้งเตือน Discord ส่วนตัว + สำรองย้ายเครื่อง AES-256 + สลับภาษา TH/EN + แก้จุดเสี่ยงครบ 9 จุด"
 }
