@@ -1,7 +1,7 @@
 {
-    "version":  "5.3.0",
-    "sha256":  "03127ec3ffb41686a15f336dde6e4ca2ae7eca7e3e9559e9f10d8e091d98a262",
-    "signature":  "ex90NwpVV/MaMl9Xll0iqm8kTZ6OFIiAZITdtAHT4mm2C46KGcMhgT1tv1xxHDNR7nteYyV0ZDCXCqVCLI61zge5n0KMCdK21nhwTykeQbzSU9NHMM/aQzASDSXTS9Cx99mrJt5nDMYcjUTpdPO7B/VocpSwT/hR3UyXWu9odtjf/ao+ZeyXyf9sDGlKQTiZzXboLr1dYWOKB3vHWehwMMfyXTO/faUry4DZZjhWRlHl1jdxKfBThROz7RE4I80clSaL56/8Q8qJ1WUT7TU/rYl1JR9JpHKcvp5hYf5vFim6Hxzqui6cWYzBzTlXGNxZqFZDnn4l8QEyX8U/tFfv5g==",
+    "version":  "6.1.0",
+    "sha256":  "5c40f0806606a580c8ee17a9a6c3c5b9f01afd7b920b066c3f2a56430dd73f95",
+    "signature":  "e+vpARzPPh8LKNYBfQuGNymVs6oQ2AJ/2rojZvS6/4r1dTt4OkAWCtlOzNNc2tPu+zKZdLsVkySYXVeqzke1+HwNB1QAcgyhi+Ztviuye5/6fnFn2fR48Dt/x31Og1JDXu2TuUfyzDV6RxFqJlBX82pJY+7BEu1vXqQGxDnrZNQN12OlnxG0ZZrEGaQqUObLXOlvBFeqrxn4PBpD38gyxQIeIki9HelL5Lb1X/NUNaE2d/cWKKq8pmFL7e5MHXKJhmoQJFBSG0OkL2rPGW4DnLU8BQ0D/ZKH+eLkimgP3vZA06shleNZProiyc9DARuPeHpWM0iTxw4Xik4qabv2/g==",
     "downloadUrl":  "https://raw.githubusercontent.com/Kyzxcv/KoYoX-Multi/main/KoYoX_Multi.exe",
-    "notes":  "KoYoX v5.3.0: ดีไซน์ใหม่ Atelier Glass Studio (การ์ดกระจกไล่แสง, แสง Ambient, ปุ่มไล่เฉดมิติ, แถวบัญชีขอบโค้งพร้อมไฟเขียวออนไลน์) + ฝังฟอนต์ไทย-อังกฤษพรีเมียม IBM Plex Sans Thai ในตัวแอป คมหรูทุกเครื่องไม่ต้องลงฟอนต์เพิ่ม + เพิ่มธีมใหม่ Velvet (ม่วงกำมะหยี่หรู) เป็น 6 ธีม + ระบบตรวจสเปคเครื่องและจูนตั้งค่าอัตโนมัติ (Hardware Auto-Tune: CPU/RAM/GPU/จอ) + ย่อจอ Roblox กลับขนาดที่แอปตั้งไว้เสมอแม้ขยายเองก่อนหน้า + แก้ไม่ซ่อนจอ Roblox ตอนเปิด (อยู่ที่ Taskbar ตลอด) และย่อโปรแกรม KoYoX พับลง Taskbar ปกติไม่ซ่อนลง Tray + แจ้งสรุปสิ่งที่อัปเดตให้ดูทันทีหลังอัปเดตเสร็จ"
+    "notes":  "v6.1.0 FINAL Studio Next: In-app Glassmorphism Modals (Add Account, Bulk Cookie Import, Custom Game, Note, Group, Save/Delete Profile, Confirm Dialogs), custom GlassSelect dropdowns, floating Toast notifications, Drag-and-Drop queue reorder, Shift+Click multi-select, viewport-clamped context menu, 350ms debounced inputs, 144Hz inertial smooth scroll, instant boot (no legacy splash), and full C# Pro backend."
 }
